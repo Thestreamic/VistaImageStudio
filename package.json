@@ -1,6 +1,6 @@
 {
   "name": "vista-image-studio",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "scripts": {
     "dev": "node scripts/sync-legal-files.mjs && node scripts/sync-ort-wasm.mjs && node scripts/sync-models.mjs && node scripts/sync-music-library.mjs && next dev",
