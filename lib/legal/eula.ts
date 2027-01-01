@@ -2,8 +2,8 @@
 
 export const EULA_TITLE = 'End-User License Agreement (EULA)'
 export const EULA_PRODUCT = 'Vista Image Studio'
-export const EULA_VERSION = '2026-09-27'
-export const EULA_LAST_UPDATED = 'September 27, 2026'
+export const EULA_VERSION = '2026-12-28'
+export const EULA_LAST_UPDATED = 'December 28, 2026'
 export const EULA_LICENSOR = 'The Streamic'
 export const EULA_CONTACT = 'thestreamic@gmail.com'
 export const EULA_CONTACT_MAILTO = `mailto:${EULA_CONTACT}`
@@ -271,13 +271,19 @@ GOODWILL, BUSINESS INTERRUPTION, OR COST OF SUBSTITUTE SOFTWARE, ARISING
 OUT OF OR RELATED TO YOUR USE OF OR INABILITY TO USE THE SOFTWARE, EVEN
 IF LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
 
-8.2 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, LICENSOR'S TOTAL
-CUMULATIVE LIABILITY TO YOU FOR ALL CLAIMS ARISING OUT OF OR RELATED TO
-THIS AGREEMENT OR THE SOFTWARE SHALL NOT EXCEED THE GREATER OF (A) THE
-AMOUNT YOU PAID FOR THE SOFTWARE IN THE TWELVE (12) MONTHS PRECEDING THE
-CLAIM, OR (B) TEN EUROS (EUR 10). BECAUSE THE SOFTWARE IS CURRENTLY
-PROVIDED FREE OF CHARGE, YOU ACKNOWLEDGE THAT THE AMOUNT UNDER (A) MAY BE
-ZERO.
+8.2 IF YOU USE THE SOFTWARE FOR BUSINESS, THEN TO THE MAXIMUM EXTENT
+PERMITTED BY APPLICABLE LAW LICENSOR IS NOT LIABLE TO YOU FOR ANY LOSS OR
+DAMAGE CONNECTED WITH IT, HOWEVER CAUSED, INCLUDING BY NEGLIGENCE. IF A
+COURT DECIDES THAT THIS EXCLUSION CANNOT APPLY IN FULL, LICENSOR'S TOTAL
+LIABILITY TO YOU FOR ALL CLAIMS TOGETHER IS LIMITED TO RS. 1 (ONE INDIAN
+RUPEE) OR THE SAME VALUE IN YOUR CURRENCY.
+If you use it for business, you must tell us in writing about any claim within
+12 months of when you first knew of the problem, and give us 30 days to put it
+right before you start legal action, unless you need an urgent court order.
+If a court finds that a claim you made as a business user was knowingly false, you will pay our
+reasonable legal costs. IF
+YOU ARE A CONSUMER, THIS
+SECTION 8.2 DOES NOT APPLY TO YOU, AND YOUR LEGAL RIGHTS ARE NOT AFFECTED.
 
 8.3 The limitations in this Section 8 apply regardless of the legal
 theory on which a claim is based (contract, tort, negligence, strict
@@ -295,6 +301,8 @@ or personal injury caused by negligence, or fraud.
 --------------------------------------------------------------------------
 9. INDEMNIFICATION
 --------------------------------------------------------------------------
+
+This section applies only to business users. It does not apply to consumers.
 
 9.1 To the maximum extent permitted by applicable law, you agree to
 indemnify, defend, and hold harmless Licensor and its founder from and
